@@ -1,0 +1,12 @@
+.venv
+.venv/**
+.vscode
+.vscode/**
+.git
+.git/**
+.vercel
+.vercel/**
+.env*
+.env.*
+*.local
+preview-server.cjs

@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Aditi Chandak — software engineer building thoughtful products and reliable AI systems."
+    />
+    <meta name="theme-color" content="#090a10" />
+    <title>Aditi Chandak — Software Engineer & AI Builder</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="cursor-glow" aria-hidden="true"></div>
+
+    <nav class="nav shell" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="Aditi Chandak, home">
+        <span class="brand-symbol">a<span>.</span></span>
+        <span class="brand-name">Aditi Chandak</span>
+      </a>
+      <button class="menu-button" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a class="nav-link" href="#work">Work</a>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#skills">Toolkit</a>
+        <a class="nav-link" href="#contact">Contact</a>
+        <a class="resume-button" href="./Aditi_Chandak_CV.pdf" type="application/pdf" download>
+          <span>Resume</span><span aria-hidden="true">↓</span>
+        </a>
+      </div>
+    </nav>
+
+    <main id="top">
+      <header class="hero shell">
+        <div class="hero-copy">
+          <p class="availability"><span class="availability-dot"></span> Open to thoughtful opportunities</p>
+          <p class="hero-overline reveal" data-reveal>Engineer · Builder · Curious mind</p>
+          <h1 class="hero-title reveal" data-reveal>
+            <span class="title-line">Aditi</span>
+            <span class="title-line title-second">Chandak<span class="title-period">.</span></span>
+          </h1>
+          <div class="hero-role reveal" data-reveal>
+            <span class="role-prefix">I’m a</span>
+            <span class="role-rotator" aria-live="polite">
+              <span class="role-word is-active">Software Engineer</span>
+              <span class="role-word">Full-Stack Developer</span>
+              <span class="role-word">AI Engineer</span>
+            </span>
+          </div>
+          <p class="hero-summary reveal" data-reveal>
+            I turn complex ideas into useful, dependable software — from intelligent
+            agents to the systems that make them work.
+          </p>
+          <div class="hero-actions reveal" data-reveal>
+            <a class="button button-primary magnetic" href="#work">
+              <span>Explore selected work</span><span class="button-arrow" aria-hidden="true">↘</span>
+            </a>
+            <a class="quiet-link" href="mailto:aditichandak25@gmail.com">Let’s talk <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+
+        <div class="hero-art" id="hero-art">
+          <div class="art-aura"></div>
+          <div class="art-orbit orbit-outer"></div>
+          <div class="art-orbit orbit-inner"></div>
+          <svg class="neural-network" viewBox="0 0 640 640" role="img" aria-labelledby="network-title network-desc">
+            <title id="network-title">Abstract connected systems illustration</title>
+            <desc id="network-desc">An original conceptual visualization of connected software systems, not a product screenshot.</desc>
+            <defs>
+              <radialGradient id="sphere" cx="38%" cy="30%" r="74%">
+                <stop offset="0" stop-color="#b9a8ff" stop-opacity=".96" />
+                <stop offset=".34" stop-color="#7561bd" stop-opacity=".75" />
+                <stop offset="1" stop-color="#292443" stop-opacity=".08" />
+              </radialGradient>
+              <linearGradient id="wire" x1="0" x2="1" y1="0" y2="1">
+                <stop stop-color="#cabdff" stop-opacity=".1" />
+                <stop offset=".55" stop-color="#a691f6" stop-opacity=".65" />
+                <stop offset="1" stop-color="#82b6c1" stop-opacity=".24" />
+              </linearGradient>
+              <filter id="soft-glow" x="-100%" y="-100%" width="300%" height="300%">
+                <feGaussianBlur stdDeviation="9" result="blur" />
+                <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
+              </filter>
+            </defs>
+            <g class="network-lines" fill="none" stroke="url(#wire)" stroke-width="1">
+              <path d="M92 186 215 145 315 225 450 112 535 212" />
+              <path d="m92 186 56 145 155-106 71 185 161-198" />
+              <path d="m148 331 147 125 202-32-66-175-116-24" />
+              <path d="m215 145 80 311 156-344-21 410" />
+              <path d="m92 186 203 270 240-244-90 302" />
+              <path d="m148 331 167-106 230-13-185 244" />
+              <path d="m215 145 240-33 90 100-195 113-202 6" />
+            </g>
+            <circle class="network-sphere" cx="326" cy="315" r="127" fill="url(#sphere)" />
+            <circle class="sphere-ring" cx="326" cy="315" r="127" fill="none" stroke="#bcaeff" stroke-opacity=".33" />
+            <g class="network-points" filter="url(#soft-glow)">
+              <circle cx="92" cy="186" r="4" /><circle cx="215" cy="145" r="4" />
+              <circle cx="315" cy="225" r="5" /><circle cx="450" cy="112" r="4" />
+              <circle cx="535" cy="212" r="4" /><circle cx="148" cy="331" r="5" />
+              <circle cx="295" cy="456" r="4" /><circle cx="450" cy="431" r="5" />
+              <circle cx="493" cy="330" r="4" /><circle cx="385" cy="298" r="4" />
+              <circle cx="234" cy="337" r="3" /><circle cx="415" cy="540" r="4" />
+            </g>
+            <circle class="sphere-highlight" cx="280" cy="271" r="20" />
+          </svg>
+          <div class="art-label art-label-top"><span class="label-pulse"></span> SYSTEMS IN MOTION</div>
+          <div class="art-label art-label-bottom"><span>AI</span> made practical</div>
+          <div class="art-coordinate">LANGUAGE<br />→ RELIABLE ACTION</div>
+          <p class="art-caption">Abstract systems illustration</p>
+        </div>
+
+        <a class="scroll-cue" href="#work"><span></span> Scroll to explore</a>
+        <div class="hero-index">PORTFOLIO <span>—</span> 2026</div>
+      </header>
+
+      <section class="proof-strip" aria-label="Selected achievements">
+        <div class="shell proof-grid">
+          <div class="proof-item"><strong data-counter="36" data-suffix="/36">36/36</strong><span>Agent evaluation scenarios</span></div>
+          <div class="proof-item"><strong data-counter="20" data-suffix="+">20+</strong><span>REST APIs developed</span></div>
+          <div class="proof-item"><strong data-counter="500" data-suffix="+">500+</strong><span>DSA problems solved</span></div>
+          <div class="proof-item"><strong data-counter="4" data-suffix="+">4+</strong><span>External Schedura users</span></div>
+        </div>
+      </section>
+
+      <section class="work section-shell" id="work">
+        <div class="section-heading reveal" data-reveal>
+          <div>
+            <p class="eyebrow"><span>01</span> Selected work</p>
+            <h2>Built with a point<br />of <em>view.</em></h2>
+          </div>
+          <p class="section-intro">A few problems I’ve enjoyed getting my hands into — and the systems I built around them.</p>
+        </div>
+
+        <article class="case-study schedura-case reveal" data-reveal>
+          <div class="case-copy">
+            <div class="case-topline"><span>01 / 03</span><span>AI · MULTI-AGENT SYSTEMS</span></div>
+            <p class="case-kicker">FEATURED CASE STUDY</p>
+            <h3>Schedura <span>AI</span></h3>
+            <p class="case-summary">
+              A scheduling copilot that turns natural-language requests into coordinated,
+              policy-aware booking workflows — with a human in the loop.
+            </p>
+            <div class="case-stats">
+              <div><strong>4</strong><span>orchestrated agents</span></div>
+              <div><strong>36/36</strong><span>deterministic evals</span></div>
+              <div><strong>6</strong><span>policy documents</span></div>
+            </div>
+            <p class="case-detail">
+              Built with LangGraph, FastAPI, Gemini, RAG, Pydantic, React, Node.js and MySQL.
+              Includes source-cited policy retrieval, structured outputs, approval gates,
+              execution tracing and deterministic fallback.
+            </p>
+            <div class="case-tags"><span>Optimistic locking</span><span>Advisory locks</span><span>Transactions</span><span>Idempotency</span></div>
+            <div class="case-actions">
+              <a class="button button-primary magnetic" href="https://calendly-clone-client.vercel.app/" target="_blank" rel="noreferrer">Open live demo <span>↗</span></a>
+              <a class="case-repo" href="https://github.com/A05Chandak/schedura" target="_blank" rel="noreferrer">GitHub repository <span>↗</span></a>
+            </div>
+          </div>
+          <div class="schedura-visual">
+            <div class="visual-caption"><span>01 — SYSTEM MAP</span><span>CONCEPTUAL VISUALIZATION</span></div>
+            <div class="architecture" aria-label="Conceptual architecture illustration of Schedura agents and connected services">
+              <svg class="architecture-wires" viewBox="0 0 640 420" aria-hidden="true">
+                <path d="M319 207 159 99M319 207 481 99M319 207 159 320M319 207 481 320M159 99 84 207M481 99 555 207M159 320 84 207M481 320 555 207M84 207 319 207M555 207 319 207" />
+                <path class="wire-flow" d="M319 207 159 99M319 207 481 99M319 207 159 320M319 207 481 320M159 99 84 207M481 99 555 207M159 320 84 207M481 320 555 207M84 207 319 207M555 207 319 207" />
+              </svg>
+              <div class="arch-node node-core"><span class="node-glyph">S</span><b>Schedura</b><small>orchestrator</small></div>
+              <div class="arch-node node-booking"><span class="node-glyph">01</span><b>Booking</b><small>intent → action</small></div>
+              <div class="arch-node node-availability"><span class="node-glyph">02</span><b>Availability</b><small>slot analysis</small></div>
+              <div class="arch-node node-policy"><span class="node-glyph">03</span><b>Policy RAG</b><small>retrieval + citations</small></div>
+              <div class="arch-node node-conflict"><span class="node-glyph">04</span><b>Conflict</b><small>safe execution</small></div>
+              <div class="arch-node node-tools"><span>API TOOLS</span><i>book · move · cancel</i></div>
+              <div class="arch-node node-db"><span>MYSQL</span><i>transactions · locks</i></div>
+              <div class="arch-node node-human"><span>HUMAN REVIEW</span><i>approval checkpoint</i></div>
+              <div class="arch-center-note">one request<br /><span>many coordinated steps</span></div>
+            </div>
+            <div class="schedura-window">
+              <div class="mini-window-head"><span class="window-lights"><i></i><i></i><i></i></span><span>Schedura · agent trace</span><span class="trace-live">● TRACE</span></div>
+              <div class="mini-window-body">
+                <div class="mini-prompt"><span>YOU</span><p>Find a time for a review with Rohan next Tuesday.</p></div>
+                <div class="mini-response">
+                  <span class="response-icon">S</span>
+                  <div><b>Availability checked</b><span>Policy source cited · approval required</span></div>
+                  <i>✓</i>
+                </div>
+                <div class="mini-approval"><span>PROPOSED SLOT</span><b>Tuesday · 10:30 AM</b><span class="approval-state">AWAITING APPROVAL</span></div>
+              </div>
+            </div>
+            <p class="concept-note">Original conceptual interface illustration — not a product screenshot.</p>
+          </div>
+        </article>
+        <div class="case-footnotes reveal" data-reveal>
+          <span>09 MySQL integration scenarios</span><span>19 Python & Node.js tests</span>
+          <span>20+ REST APIs</span><span>4+ external users</span>
+        </div>
+
+        <article class="case-study hatter-case reveal" data-reveal>
+          <div class="hatter-visual">
+            <div class="visual-caption"><span>02 — DATA PIPELINE</span><span>CONCEPTUAL VISUALIZATION</span></div>
+            <div class="pipeline">
+              <div class="pipeline-stage" data-stage="records"><span class="stage-icon">01</span><b>Raw records</b><small>3,000+ entries</small><div class="raw-stream"><i></i><i></i><i></i><i></i><i></i></div></div>
+              <div class="pipeline-connector"><i></i></div>
+              <div class="pipeline-stage" data-stage="index"><span class="stage-icon">02</span><b>Clean & index</b><small>Python · NLP</small><div class="clean-grid"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+              <div class="pipeline-connector"><i></i></div>
+              <div class="pipeline-stage" data-stage="search"><span class="stage-icon">03</span><b>BM25 search</b><small>Redis · MongoDB</small><div class="rank-bars"><i></i><i></i><i></i></div></div>
+            </div>
+            <div class="search-demo" data-search-demo>
+              <form class="search-controls" role="search">
+                <label class="sr-only" for="pipeline-query">Search the conceptual Hatter Lab pipeline</label>
+                <span aria-hidden="true">⌕</span>
+                <input id="pipeline-query" type="search" placeholder="Explore stages: records, NLP, BM25" autocomplete="off" />
+                <button type="submit" aria-label="Search pipeline">↗</button>
+              </form>
+              <div class="search-results" aria-live="polite">
+                <button type="button" class="search-result" data-stage-result="records" data-search-terms="raw records ingest source">
+                  <span>01</span><b>Raw records</b><small>Ingest</small>
+                </button>
+                <button type="button" class="search-result" data-stage-result="index" data-search-terms="clean index python nlp normalize">
+                  <span>02</span><b>Clean & index</b><small>Python · NLP</small>
+                </button>
+                <button type="button" class="search-result" data-stage-result="search" data-search-terms="bm25 search retrieval rank redis mongo">
+                  <span>03</span><b>Ranked search</b><small>BM25</small>
+                </button>
+              </div>
+              <p class="search-status" role="status" aria-live="polite"></p>
+              <p class="search-demo-note">Interactive pipeline concept · searches these stages locally, not the live project backend.</p>
+            </div>
+            <div class="latency-panel">
+              <div class="latency-title"><span>QUERY LATENCY</span><span>MEASURED IMPROVEMENT</span></div>
+              <div class="latency-row"><span>Before</span><div class="latency-track"><i class="latency-before"></i></div><b>500ms</b></div>
+              <div class="latency-row"><span>After</span><div class="latency-track"><i class="latency-after"></i></div><b>200ms</b></div>
+              <div class="latency-result">−60% response latency <span>· 10+ concurrent users</span></div>
+            </div>
+            <p class="concept-note">Original conceptual data-flow illustration — not a product screenshot.</p>
+          </div>
+          <div class="case-copy">
+            <div class="case-topline"><span>02 / 03</span><span>ETL · INFORMATION RETRIEVAL</span></div>
+            <p class="case-kicker">SEARCH THAT FEELS INSTANT</p>
+            <h3>Hatter <span>Lab</span></h3>
+            <p class="case-summary">
+              A Python ETL and BM25 retrieval system that transforms messy source data
+              into a fast, searchable knowledge base.
+            </p>
+            <p class="case-detail">
+              Cleaned, normalized and indexed 3,000+ records. Added index caching to cut
+              API response latency from 500ms to 200ms while maintaining stable throughput
+              for 10+ concurrent users.
+            </p>
+            <div class="case-tags"><span>Python</span><span>BM25</span><span>MongoDB</span><span>Redis</span><span>React</span><span>Express</span></div>
+            <a class="case-repo" href="https://github.com/A05Chandak/hatterLab" target="_blank" rel="noreferrer">Explore Hatter Lab on GitHub <span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="case-study tracknet-case reveal" data-reveal>
+          <div class="case-copy">
+            <div class="case-topline"><span>03 / 03</span><span>COMPUTER VISION · VIDEO ANALYTICS</span></div>
+            <p class="case-kicker">SEEING THE DETAILS</p>
+            <h3>Track<span>Net</span></h3>
+            <p class="case-summary">
+              An end-to-end computer vision pipeline for detecting, tracking and
+              analyzing entities across video.
+            </p>
+            <p class="case-detail">
+              Fine-tuned YOLOv5 with transfer learning and data augmentation on 600+
+              annotated images. Automated K-Means clustering reduced false positives by 20%.
+            </p>
+            <div class="track-metrics"><div><strong>80–90%</strong><span>detection accuracy</span></div><div><strong>600+</strong><span>annotated images</span></div><div><strong>−20%</strong><span>false positives</span></div></div>
+            <div class="case-tags"><span>YOLOv5</span><span>OpenCV</span><span>NumPy</span><span>Supervision</span><span>Scikit-learn</span></div>
+            <a class="case-repo" href="https://github.com/A05Chandak/tracknet" target="_blank" rel="noreferrer">Explore TrackNet on GitHub <span>↗</span></a>
+          </div>
+          <div class="track-visual">
+            <div class="visual-caption"><span>03 — TRACKING VIEW</span><span>CONCEPTUAL VISUALIZATION</span></div>
+            <div class="vision-screen" aria-label="Conceptual computer vision detection and tracking visualization">
+              <div class="vision-toolbar"><span>FRAME 0184</span><span>YOLOv5 · TRACK MODE</span><span class="vision-record"><i></i> RUNNING</span></div>
+              <div class="vision-scene">
+                <div class="scene-horizon"></div>
+                <div class="scene-object object-one"></div>
+                <div class="scene-object object-two"></div>
+                <div class="detection-frame detect-one"><span>PERSON · 0.91</span></div>
+                <div class="detection-frame detect-two"><span>PERSON · 0.87</span></div>
+                <svg class="track-paths" viewBox="0 0 600 360" aria-hidden="true"><path d="M190 265Q230 210 264 151T340 108" /><path d="M390 224Q420 201 450 176T485 118" /></svg>
+                <div class="track-target target-one"><span>042</span></div>
+                <div class="track-target target-two"><span>017</span></div>
+                <div class="vision-crosshair">+</div>
+                <div class="vision-coordinates">X 0384.2<br />Y 0218.8</div>
+              </div>
+              <div class="vision-footer"><span>OBJECTS <b>02</b></span><span>INFERENCE <b>ACTIVE</b></span><span>TRACK IDS <b>042 · 017</b></span></div>
+            </div>
+            <p class="concept-note">Original conceptual computer vision illustration — not a source video frame.</p>
+          </div>
+        </article>
+      </section>
+
+      <section class="about section-shell" id="about">
+        <div class="about-heading reveal" data-reveal>
+          <p class="eyebrow"><span>02</span> A little about me</p>
+          <h2>Good work starts<br />with <em>curiosity.</em></h2>
+          <p class="about-lede">
+            I’m an Electronics and Communication Engineering student who likes to
+            understand how things work — then make them work better.
+          </p>
+        </div>
+        <div class="about-bento">
+          <article class="bento-card education-card reveal" data-reveal>
+            <span class="card-index">01 — THE FOUNDATION</span>
+            <div class="education-mark">IIIT<span>N</span></div>
+            <p>Indian Institute of Information Technology, Nagpur</p>
+            <div class="education-meta"><span>B.Tech · Electronics & Communication</span><span>2023 — 2027</span></div>
+            <div class="cpi-line"><span>Current CPI</span><b>7.66 <i>/ 10</i></b></div>
+          </article>
+          <article class="bento-card approach-card reveal" data-reveal>
+            <span class="card-index">02 — WHAT I’M DRAWN TO</span>
+            <h3>Useful intelligence.<br /><em>Thoughtful engineering.</em></h3>
+            <p>
+              Agentic AI is exciting — but the interesting work is making it dependable:
+              good retrieval, clear boundaries, observable execution and safe data changes.
+            </p>
+            <div class="interest-orbit"><span>AI</span><i>systems</i><b>people</b></div>
+          </article>
+          <article class="bento-card internship-card reveal" data-reveal>
+            <span class="card-index">03 — IN PRACTICE</span>
+            <div class="timeline-heading"><span class="timeline-dot"></span><span>MAY — JUL 2025</span></div>
+            <h3>Frontend Development Intern</h3>
+            <p class="internship-org">Under Dr. Sushmita Dandeliya · TiHAN–IIT Hyderabad funded research project</p>
+            <p class="internship-story">
+              Worked with a three-person research team on a drone-based crop monitoring
+              system. Built a responsive interface that made seven crop health metrics
+              easier to interpret, and helped align five new microservices through clear
+              API contracts and consistent data schemas.
+            </p>
+            <div class="internship-outcomes"><span>7 health metrics visualized</span><span>5 services integrated</span><span>~10 iterative releases</span></div>
+          </article>
+          <article class="bento-card beyond-card reveal" data-reveal>
+            <span class="card-index">04 — BEYOND THE BUILD</span>
+            <div class="beyond-stat"><strong>500<span>+</span></strong><span>problems solved<br />across DSA platforms</span></div>
+            <div class="beyond-divider"></div>
+            <h3>Estoria Drama Club</h3>
+            <p>Co-led IIIT Nagpur’s 30-member club, organized 8 events, and celebrated wins at Aavahan and Dahaad 2025.</p>
+            <div class="theatre-marks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="toolkit section-shell" id="skills">
+        <div class="section-heading reveal" data-reveal>
+          <div>
+            <p class="eyebrow"><span>03</span> Tools of the trade</p>
+            <h2>A toolkit, not<br />a <em>scorecard.</em></h2>
+          </div>
+          <p class="section-intro">The technologies I reach for when the problem calls for them. No arbitrary levels — just tools used to build.</p>
+        </div>
+        <div class="ecosystem reveal" data-reveal>
+          <svg class="ecosystem-lines" viewBox="0 0 1000 500" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M500 250 180 100M500 250 500 85M500 250 820 100M500 250 180 400M500 250 500 415M500 250 820 400" />
+          </svg>
+          <div class="ecosystem-core"><span class="core-orbit"></span><b>AC</b><small>BUILD · LEARN · REPEAT</small></div>
+          <div class="tech-cluster cluster-ai">
+            <div class="cluster-heading"><span>01</span><b>AI & AGENTS</b></div>
+            <div class="tech-items">
+              <span class="tech-chip"><i class="tech-mark mark-lg">LG</i>LangGraph</span>
+              <span class="tech-chip"><i class="tech-mark mark-gemini">✳</i>Gemini API</span>
+              <span class="tech-chip"><i class="tech-mark mark-python">Py</i>RAG</span>
+              <span class="tech-chip"><i class="tech-mark mark-nlp">N</i>Prompting</span>
+              <span class="tech-chip"><i class="tech-mark mark-eval">✓</i>Agent evals</span>
+            </div>
+          </div>
+          <div class="tech-cluster cluster-frontend">
+            <div class="cluster-heading"><span>02</span><b>FRONTEND</b></div>
+            <div class="tech-items">
+              <span class="tech-chip"><i class="tech-mark mark-react">⚛</i>React</span>
+              <span class="tech-chip"><i class="tech-mark mark-next">N</i>Next.js</span>
+              <span class="tech-chip"><i class="tech-mark mark-ts">TS</i>TypeScript</span>
+              <span class="tech-chip"><i class="tech-mark mark-tailwind">≈</i>Tailwind</span>
+            </div>
+          </div>
+          <div class="tech-cluster cluster-backend">
+            <div class="cluster-heading"><span>03</span><b>BACKEND</b></div>
+            <div class="tech-items">
+              <span class="tech-chip"><i class="tech-mark mark-node">JS</i>Node.js</span>
+              <span class="tech-chip"><i class="tech-mark mark-fast">F</i>FastAPI</span>
+              <span class="tech-chip"><i class="tech-mark mark-express">Ex</i>Express</span>
+              <span class="tech-chip"><i class="tech-mark mark-pydantic">P</i>Pydantic</span>
+            </div>
+          </div>
+          <div class="tech-cluster cluster-data">
+            <div class="cluster-heading"><span>04</span><b>DATA & STORAGE</b></div>
+            <div class="tech-items">
+              <span class="tech-chip"><i class="tech-mark mark-mysql">My</i>MySQL</span>
+              <span class="tech-chip"><i class="tech-mark mark-mongo">M</i>MongoDB</span>
+              <span class="tech-chip"><i class="tech-mark mark-redis">R</i>Redis</span>
+              <span class="tech-chip"><i class="tech-mark mark-vector">⌕</i>Vector search</span>
+            </div>
+          </div>
+          <div class="tech-cluster cluster-ml">
+            <div class="cluster-heading"><span>05</span><b>ML & VISION</b></div>
+            <div class="tech-items">
+              <span class="tech-chip"><i class="tech-mark mark-yolo">Y</i>YOLOv5/8</span>
+              <span class="tech-chip"><i class="tech-mark mark-cv">CV</i>OpenCV</span>
+              <span class="tech-chip"><i class="tech-mark mark-tf">TF</i>TensorFlow</span>
+              <span class="tech-chip"><i class="tech-mark mark-data">∑</i>NumPy · Pandas</span>
+            </div>
+          </div>
+          <div class="tech-cluster cluster-foundations">
+            <div class="cluster-heading"><span>06</span><b>FOUNDATIONS</b></div>
+            <div class="tech-items">
+              <span class="tech-chip"><i class="tech-mark mark-cpp">C+</i>C++ · C</span>
+              <span class="tech-chip"><i class="tech-mark mark-sql">SQL</i>SQL</span>
+              <span class="tech-chip"><i class="tech-mark mark-docker">▦</i>Docker</span>
+              <span class="tech-chip"><i class="tech-mark mark-git">⌘</i>Git</span>
+            </div>
+          </div>
+        </div>
+        <div class="toolkit-note reveal" data-reveal>
+          <span>Also in the workflow</span>
+          JavaScript · Python · HTML · CSS · LLM integration · multi-agent orchestration · REST APIs · tool calling · structured outputs · human-in-the-loop · vector stores · NLP · BM25 · scikit-learn · Matplotlib · Supervision · TensorFlow · system design · concurrency · transactions · idempotency · caching · ETL · Docker · Vercel · Render · Railway · GitHub · Pytest · Cursor · Codex · GitHub Copilot
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <div class="contact-backdrop" aria-hidden="true"></div>
+        <div class="contact-inner section-shell reveal" data-reveal>
+          <p class="eyebrow"><span>04</span> The next thing</p>
+          <h2>Have something<br /><em>interesting</em> to build?</h2>
+          <p class="contact-intro">I’m always up for a thoughtful conversation about ambitious ideas and the details that make them real.</p>
+          <div class="contact-actions">
+            <a class="email-link" href="mailto:aditichandak25@gmail.com">aditichandak25@gmail.com <span>↗</span></a>
+            <button class="copy-button" type="button" data-copy-email="aditichandak25@gmail.com"><span class="copy-icon">⧉</span> Copy email</button>
+            <span class="copy-status" aria-live="polite"></span>
+          </div>
+          <div class="contact-bottom">
+            <div class="social-links">
+              <a href="https://github.com/A05Chandak" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
+              <a href="https://www.linkedin.com/in/aditi-chandak-2a840b2b1/" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a>
+            </div>
+            <a class="resume-link" href="./Aditi_Chandak_CV.pdf" type="application/pdf" download>Download resume <span>↓</span></a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer section-shell">
+      <a class="footer-brand" href="#top">Aditi Chandak<span>.</span></a>
+      <p>Designed and built with intention.</p>
+      <a href="#top" class="back-top">Back to top ↑</a>
+    </footer>
+    <script src="./script.js"></script>
+  </body>
+</html>
